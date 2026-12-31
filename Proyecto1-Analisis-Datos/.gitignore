@@ -1,0 +1,14 @@
+# Bases de datos originales
+*.xlsx
+*.xls
+*.csv
+
+# Datos procesados
+02_INGENIERIA_DE_DATOS/03_DATOS_PROCESADOS/
+
+# Archivos temporales de Python
+__pycache__/
+*.pyc
+
+# Archivos temporales de Jupyter
+.ipynb_checkpoints/
